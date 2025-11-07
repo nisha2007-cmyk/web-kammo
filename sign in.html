@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Universe Sign-In</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+
+    .universe-bg {
+      background: radial-gradient(circle at bottom, #020024, #090979, #00d4ff);
+      color: white;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-attachment: fixed;
+      background-size: cover;
+    }
+
+
+    .home-container,
+    .signin-container {
+      text-align: center;
+      background: rgba(0, 0, 0, 0.5);
+      padding: 50px;
+      border-radius: 15px;
+      box-shadow: 0 0 30px rgba(255, 255, 255, 0.2);
+    }
+
+
+    .title {
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+    }
+
+    .subtitle {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+    }
+
+
+    .signin-btn,
+    button {
+      background: linear-gradient(90deg, #00c6ff, #0072ff);
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 30px;
+      cursor: pointer;
+      font-size: 1rem;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .signin-btn:hover,
+    button:hover {
+      background: linear-gradient(90deg, #0072ff, #00c6ff);
+      transform: scale(1.05);
+    }
+
+
+    .signin-form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      margin-bottom: 20px;
+    }
+
+    .signin-form input {
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      outline: none;
+    }
+
+    .back-link {
+      color: #00c6ff;
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+
+    .back-link:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+
+<body class="universe-bg">
+  <div class="signin-container">
+    <h1 class="title">Welcome to the Universe</h1>
+    <a href="index.html">Planets</a>
+    <a href="stars.html">Stars</a>
+    <a href="galaxies.html">Galaxies</a>
+    <div class="auth-buttons">
+
+      <button><a href="sign in.html">Sign In</a></button>
+      <!-- <button><a href="log in.html">Log In</a></button> -->
+
+      <form class="signin-form">
+        <input type="text" placeholder="Username" required />
+        <input type="password" placeholder="Password" required />
+        <button type="submit">Sign In</button>
+      </form>
+
+
+      <a href="index.html" class="back-link">← Back to Home</a>
+    </div>
+</body>
+
+</html>
